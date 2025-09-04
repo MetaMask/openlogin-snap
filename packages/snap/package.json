@@ -28,7 +28,7 @@
     "watch:torus": "torus-scripts start"
   },
   "dependencies": {
-    "@babel/runtime": "^7.19.0",
+    "@babel/runtime": "^7.28.3",
     "@toruslabs/tss-lib": "^0.0.2",
     "@web3auth-mpc/ethereum-provider": "^2.1.22",
     "async-mutex": "^0.4.0"
